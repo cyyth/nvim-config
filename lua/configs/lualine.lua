@@ -1,0 +1,134 @@
+local theme = function()
+	local colors = {
+		darkgray = "#16161d",
+		-- gray = "#727169",
+		gray = "#96958a",
+		-- bg = nil,
+		-- bg = "#16161D",
+		bg = "#13131a",
+		normal = "#7e9cd8",
+		insert = "#98bb6c",
+		visual = "#a9a1e1",
+		replace = "#e46876",
+		command = "#e6c384",
+	}
+	return {
+		inactive = {
+			a = { fg = colors.gray, bg = colors.bg, gui = "bold" },
+			b = { fg = colors.gray, bg = colors.bg },
+			c = { fg = colors.gray, bg = colors.bg },
+		},
+		visual = {
+			a = { fg = colors.visual, bg = colors.bg, gui = "bold" },
+			b = { fg = colors.gray, bg = colors.bg },
+			c = { fg = colors.gray, bg = colors.bg },
+		},
+		replace = {
+			a = { fg = colors.replace, bg = colors.bg, gui = "bold" },
+			b = { fg = colors.gray, bg = colors.bg },
+			c = { fg = colors.gray, bg = colors.bg },
+		},
+		normal = {
+			a = { fg = colors.normal, bg = colors.bg, gui = "bold" },
+			b = { fg = colors.gray, bg = colors.bg },
+			c = { fg = colors.gray, bg = colors.bg },
+		},
+		insert = {
+			a = { fg = colors.insert, bg = colors.bg, gui = "bold" },
+			b = { fg = colors.gray, bg = colors.bg },
+			c = { fg = colors.gray, bg = colors.bg },
+		},
+		command = {
+			a = { fg = colors.command, bg = colors.bg, gui = "bold" },
+			b = { fg = colors.gray, bg = colors.bg },
+			c = { fg = colors.gray, bg = colors.bg },
+		},
+	}
+end
+
+
+require('lualine').setup {
+  options = {
+    icons_enabled = true,
+    theme = theme(),
+    component_separators = { left = '', right = ''},
+    section_separators = { left = '', right = ''},
+    disabled_filetypes = {
+      statusline = {},
+      winbar = {},
+    },
+    ignore_focus = {},
+    always_divide_middle = true,
+    globalstatus = false,
+    refresh = {
+      statusline = 1000,
+      tabline = 1000,
+      winbar = 1000,
+    }
+  },
+  sections = {
+
+    lualine_a = {'mode'},
+    lualine_b = {
+		{'branch',
+			icon = '',
+			color = {
+				fg = '#e6c384'
+			}
+		},
+		'diff',
+		'diagnostics'
+	},
+    lualine_c = {
+		{'filename',
+			file_status = true,      -- Displays file status (readonly status, modified status)
+			newfile_status = true,  -- Display new file status (new file means no write after created)
+			path = 3,				-- 0: Just the filename
+									-- 1: Relative path
+									-- 2: Absolute path
+									-- 3: Absolute path, with tilde as the home directory
+									-- 4: Filename and parent dir, with tilde as the home directory
+
+			shorting_target = 40,    -- Shortens path to leave 40 spaces in the window
+									-- for other components. (terrible name, any suggestions?)
+			symbols = {
+				modified = '',      -- Text to show when the file is modified.
+				readonly = '',      -- Text to show when the file is non-modifiable or readonly.
+				unnamed = '[No Name]', -- Text to show for unnamed buffers.
+				newfile = '󰛄',     -- Text to show for newly created file before first write
+			}
+		}
+	},
+    lualine_x = {
+		-- 'encoding',
+		{'fileformat',
+		symbols = {
+			unix = 'unix',
+			dos = 'dos',
+			mac = 'mac'
+			}
+		},
+	},
+    lualine_y = {
+		{'filetype',
+		colored = false,
+		icon_only = false,
+		icon = { align = 'right' }
+		}
+	},
+    -- lualine_y = {'progress'},
+    lualine_z = {'location'}
+  },
+  inactive_sections = {
+    lualine_a = {},
+    lualine_b = {},
+    lualine_c = {'filename'},
+    lualine_x = {'location'},
+    lualine_y = {},
+    lualine_z = {}
+  },
+  tabline = {},
+  winbar = {},
+  inactive_winbar = {},
+  extensions = {}
+}
