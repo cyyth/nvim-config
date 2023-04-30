@@ -100,7 +100,7 @@ require('lualine').setup {
 		}
 	},
     lualine_x = {
-		-- 'encoding',
+		'encoding',
 		{'fileformat',
 		symbols = {
 			unix = 'unix',
@@ -110,11 +110,11 @@ require('lualine').setup {
 		},
 	},
     lualine_y = {
-		{'filetype',
-		colored = false,
-		icon_only = false,
-		icon = { align = 'right' }
-		}
+		-- {'filetype',
+		-- 	colored = false,
+		-- 	icon_only = false,
+		-- 	icon = { align = 'right' }
+		-- }
 	},
     -- lualine_y = {'progress'},
     lualine_z = {'location'}

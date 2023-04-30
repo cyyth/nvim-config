@@ -6,6 +6,8 @@ require("configs.colorscheme")
 require("configs.gitsigns")
 require("configs.lualine")
 require("configs.comment")
+require("configs.tree")
+-- require("configs.notify")
 
 local indent = 4
 vim.opt.tabstop = indent
@@ -26,6 +28,7 @@ vim.opt.showmode = false -- no mode
 vim.opt.textwidth = 0
 vim.opt.cmdheight = 1
 vim.opt.clipboard = 'unnamedplus' -- universal clipboard
+vim.opt.termguicolors = true
 
 vim.opt.listchars:append({ tab = ' ' })
 vim.opt.listchars:append({ trail = '•' })

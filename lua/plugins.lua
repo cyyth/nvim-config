@@ -14,4 +14,10 @@ return require('packer').startup(function(use)
 	use 'machakann/vim-highlightedyank'
 	use { "catppuccin/nvim", as = "catppuccin" }
 	use 'numToStr/Comment.nvim'
+	use 'nvim-tree/nvim-tree.lua'
+	use {'romgrk/barbar.nvim', requires = {
+		'lewis6991/gitsigns.nvim', -- OPTIONAL: for git status
+		'nvim-tree/nvim-web-devicons', -- OPTIONAL: for file icons
+		}
+	}
 end)

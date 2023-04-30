@@ -1,10 +1,10 @@
 require('Comment').setup({
 	toggler = {
 		line = 'cc',
-		block = 'bb'
+		block = 'cb'
 	},
 	opleader = {
 		line = 'cc',
-		block = 'bb'
+		block = 'cb'
 	}
 })
