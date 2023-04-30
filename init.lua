@@ -7,6 +7,8 @@ require("configs.gitsigns")
 require("configs.lualine")
 require("configs.comment")
 require("configs.tree")
+require("configs.lsp")
+require("configs.which-key")
 -- require("configs.notify")
 
 local indent = 4
@@ -17,8 +19,9 @@ vim.opt.smarttab = true
 
 vim.opt.encoding = 'utf8'
 vim.opt.ruler = true
+vim.opt.relativenumber = true
 vim.opt.number = true -- show line number
-vim.opt.cursorline = true -- highlight the current line
+vim.wo.cursorline = true
 vim.opt.wrapscan = true
 vim.opt.wrap = false
 vim.opt.writebackup = false
@@ -30,7 +33,14 @@ vim.opt.cmdheight = 1
 vim.opt.clipboard = 'unnamedplus' -- universal clipboard
 vim.opt.termguicolors = true
 
-vim.opt.listchars:append({ tab = ' ' })
+-- Italics
+vim.cmd[[
+    set t_ZH=^[[3m
+    set t_ZR=^[[23m
+]]
+
+vim.opt.fillchars='eob: ' -- remove tilde at the eob
+-- vim.opt.listchars:append({ tab = ' ' })
 vim.opt.listchars:append({ trail = '•' })
 vim.opt.listchars:append({ eol = '↲' })
 vim.opt.listchars:append({ nbsp = '␣'})
@@ -40,4 +50,4 @@ vim.opt.list = true
 
 vim.opt.smartcase = true
 vim.opt.showbreak = '↳ '
-vim.wo.colorcolumn = '80'
+vim.opt.colorcolumn = '80'

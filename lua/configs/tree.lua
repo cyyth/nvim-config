@@ -50,5 +50,3 @@ require("nvim-tree").setup({
 		dotfiles = false,
 	},
 })
-
-vim.keymap.set("n", "<leader>e", ":NvimTreeToggle<CR>", { silent = true })
