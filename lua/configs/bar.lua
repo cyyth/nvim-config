@@ -27,7 +27,7 @@ require 'barbar'.setup {
 			custom_colors = false,
 			enabled = true,
 		},
-		separator = { left = '▎', right = '' },
+		separator = { left = '', right = '' },
 		modified = { button = '●' },
 		pinned = { button = '車', filename = true, separator = { right = '' } },
 		alternate = { filetype = { enabled = false } },
