@@ -54,6 +54,10 @@ vim.opt.smartcase = true
 vim.opt.showbreak = '↳ '
 vim.opt.colorcolumn = {'100'}
 
+vim.cmd[[
+	let g:latex_to_unicode_tab = "insert"
+	]]
+
 -- Small Plugins
 require('colorizer').setup()
 require("virt-column").setup({char = "│"})

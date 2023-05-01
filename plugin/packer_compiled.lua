@@ -115,6 +115,11 @@ _G.packer_plugins = {
     path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/indent-blankline.nvim",
     url = "https://github.com/lukas-reineke/indent-blankline.nvim"
   },
+  ["julia-vim"] = {
+    loaded = true,
+    path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/julia-vim",
+    url = "https://github.com/JuliaEditorSupport/julia-vim"
+  },
   ["lsp-zero.nvim"] = {
     loaded = true,
     path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/lsp-zero.nvim",

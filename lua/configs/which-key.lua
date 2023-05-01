@@ -3,6 +3,7 @@ local wk = require("which-key")
 wk.setup({
 })
 
+-- User Interface
 wk.register({
 	["<leader>"] = {"<cmd>Telescope find_files<cr>", "Find files using Telescope"},
 	a = {"<cmd>AerialToggle!<CR>", "Toggle Aerial"},
@@ -20,6 +21,7 @@ wk.register({
 	["<C-c>"] = {"<cmd>BufferClose<cr>", "Close current buffer"},
 })
 
+-- Panes navigaitons
 wk.register({
 	name = "pane navigation",
 	["<C-h>"] = {"Move to the left split pane"},
@@ -30,4 +32,9 @@ wk.register({
 	["<C-A-j>"] = {"<cmd>resize -2<cr>", "Resize the split pane "},
 	["<C-A-k>"] = {"<cmd>resize +2<cr>", "Resize the split pane "},
 	["<C-A-l>"] = {"<cmd>vertical resize -2<cr>", "Resize the split pane "},
+})
+
+-- Extras
+wk.register({
+	["<C-space>"] = {"LaTeX to Unicode"},
 })

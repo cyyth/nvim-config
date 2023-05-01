@@ -36,6 +36,9 @@ return require('packer').startup(function(use)
 	use 'machakann/vim-highlightedyank'
 	use 'numToStr/Comment.nvim'
 
+	-- Extra languages support
+	use 'JuliaEditorSupport/julia-vim'
+
 	-- LSP and Treesitter
 	use ('nvim-treesitter/nvim-treesitter', {run = ':TSUpdate'})
 	use 'onsails/lspkind.nvim'
