@@ -20,10 +20,10 @@ lsp.ensure_installed({
 })
 
 lsp.set_sign_icons({ -- hide all the sign icons
-  error = '',
-  warn = '',
-  hint = '',
-  info = ''
+	error = '',
+	warn = '',
+	hint = '',
+	info = ''
 })
 
 lsp.setup()

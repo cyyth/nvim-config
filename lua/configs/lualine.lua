@@ -122,28 +122,28 @@ local config = {
 		-- 	}
 		-- },
 	},
-    lualine_y = {
+    -- lualine_y = {
 		-- {'filetype',
 		-- 	colored = false,
 		-- 	icon_only = false,
 		-- 	icon = { align = 'right' }
 		-- }
+		-- },
+		lualine_y = { 'progress'},
+		lualine_z = {'location'}
 	},
-    lualine_y = { 'progress'},
-    lualine_z = {'location'}
-  },
-  inactive_sections = {
-    lualine_a = {},
-    lualine_b = {},
-    lualine_c = {'filename'},
-    lualine_x = {'location'},
-    lualine_y = {},
-    lualine_z = {}
-  },
-  tabline = {},
-  winbar = {},
-  inactive_winbar = {},
-  extensions = {}
+	inactive_sections = {
+		lualine_a = {},
+		lualine_b = {},
+		lualine_c = {'filename'},
+		lualine_x = {'location'},
+		lualine_y = {},
+		lualine_z = {}
+	},
+	tabline = {},
+	winbar = {},
+	inactive_winbar = {},
+	extensions = {}
 }
 
 require('lualine').setup(config)
