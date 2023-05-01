@@ -1,12 +1,24 @@
 local wk = require("which-key")
 
 wk.setup({
+	plugins = {
+		presets = {
+			operator = false,
+			motions = false,
+			windows = false,
+			nav = false,
+		},
+	}
 })
 
 -- User Interface
 wk.register({
-	["<leader>"] = {"<cmd>Telescope find_files<cr>", "Find files using Telescope"},
-	a = {"<cmd>AerialToggle!<CR>", "Toggle Aerial"},
+	["<leader>"] = {"<cmd>Telescope find_files theme=ivy<cr>", "Find files using Telescope"},
+	a = {
+		name = 'aerial',
+		{"<cmd>AerialToggle!<CR>", "Toggle Aerial"},
+		n = {"<cmd>AerialNavOpen<CR>", "Open AerialNav"},
+	},
 	e = {"<cmd>NvimTreeToggle<cr>", "Toggle the side file explorer [NvimTree]"},
 	["-"] = {"<cmd>new<cr>", "Split horizontal"},
 	["|"] = {"<cmd>vnew<cr>", "Split horizontal"},

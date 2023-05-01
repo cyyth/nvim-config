@@ -60,6 +60,6 @@ vim.cmd[[
 
 -- Small Plugins
 require('colorizer').setup()
-require("virt-column").setup({char = "│"})
+require('virt-column').setup({char = "│"})
 vim.cmd[[ highlight VirtColumn guifg=#28282f ]]
 

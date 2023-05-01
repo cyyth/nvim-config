@@ -17,8 +17,8 @@ require('nightfox').setup({
 		terminal_colors = true,
 		styles = {
 			comments = "italic",
-			keywords = "bold",
-			types = "NONE"
+			keywords = "bold,italic",
+			types = "bold"
 		},
 		inverse = {
 			match_paren = false,

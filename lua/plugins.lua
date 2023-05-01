@@ -22,10 +22,7 @@ return require('packer').startup(function(use)
 	use 'lukas-reineke/indent-blankline.nvim' -- indent line
 	use "lukas-reineke/virt-column.nvim"
 	use 'rcarriga/nvim-notify'
-	use {
-		'stevearc/aerial.nvim',
-		config = function() require('aerial').setup() end
-	}
+	use 'stevearc/aerial.nvim'
 
 	-- Quality of life
 	use {
