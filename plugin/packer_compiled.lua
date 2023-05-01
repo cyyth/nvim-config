@@ -95,15 +95,15 @@ _G.packer_plugins = {
     path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/barbar.nvim",
     url = "https://github.com/romgrk/barbar.nvim"
   },
-  ["barbecue.nvim"] = {
-    loaded = true,
-    path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/barbecue.nvim",
-    url = "https://github.com/utilyre/barbecue.nvim"
-  },
   ["cmp-nvim-lsp"] = {
     loaded = true,
     path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/cmp-nvim-lsp",
     url = "https://github.com/hrsh7th/cmp-nvim-lsp"
+  },
+  ["github-nvim-theme"] = {
+    loaded = true,
+    path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/github-nvim-theme",
+    url = "https://github.com/projekt0n/github-nvim-theme"
   },
   ["gitsigns.nvim"] = {
     loaded = true,
@@ -145,6 +145,11 @@ _G.packer_plugins = {
     path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/mason.nvim",
     url = "https://github.com/williamboman/mason.nvim"
   },
+  ["nightfox.nvim"] = {
+    loaded = true,
+    path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/nightfox.nvim",
+    url = "https://github.com/EdenEast/nightfox.nvim"
+  },
   ["nvim-cmp"] = {
     loaded = true,
     path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/nvim-cmp",
@@ -159,11 +164,6 @@ _G.packer_plugins = {
     loaded = true,
     path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/nvim-lspconfig",
     url = "https://github.com/neovim/nvim-lspconfig"
-  },
-  ["nvim-navic"] = {
-    loaded = true,
-    path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/nvim-navic",
-    url = "https://github.com/SmiteshP/nvim-navic"
   },
   ["nvim-notify"] = {
     loaded = true,
@@ -214,6 +214,11 @@ _G.packer_plugins = {
     loaded = true,
     path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/vim-highlightedyank",
     url = "https://github.com/machakann/vim-highlightedyank"
+  },
+  ["virt-column.nvim"] = {
+    loaded = true,
+    path = "/home/cyyth/.local/share/nvim/site/pack/packer/start/virt-column.nvim",
+    url = "https://github.com/lukas-reineke/virt-column.nvim"
   },
   ["which-key.nvim"] = {
     loaded = true,

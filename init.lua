@@ -52,7 +52,10 @@ vim.opt.list = true
 
 vim.opt.smartcase = true
 vim.opt.showbreak = '↳ '
-vim.opt.colorcolumn = '80'
+vim.opt.colorcolumn = {'100'}
 
 -- Small Plugins
 require('colorizer').setup()
+require("virt-column").setup({char = "│"})
+vim.cmd[[ highlight VirtColumn guifg=#28282f ]]
+

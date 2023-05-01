@@ -7,6 +7,8 @@ return require('packer').startup(function(use)
 	use 'navarasu/onedark.nvim'
 	use 'folke/tokyonight.nvim'
 	use 'nvim-tree/nvim-web-devicons'
+	use "EdenEast/nightfox.nvim"
+	use ({ 'projekt0n/github-nvim-theme', tag = 'v0.0.7' })
 
 	-- Git
 	use 'lewis6991/gitsigns.nvim'
@@ -18,6 +20,7 @@ return require('packer').startup(function(use)
 	use 'nvim-tree/nvim-tree.lua' -- file explorer
 	use 'folke/which-key.nvim'
 	use 'lukas-reineke/indent-blankline.nvim' -- indent line
+	use "lukas-reineke/virt-column.nvim"
 	use 'rcarriga/nvim-notify'
 	use {
 		'stevearc/aerial.nvim',
