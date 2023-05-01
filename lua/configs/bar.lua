@@ -35,15 +35,15 @@ require'barbar'.setup {
 		button = '',
 		-- Enables / disables diagnostic symbols
 		diagnostics = {
-			[vim.diagnostic.severity.ERROR] = {enabled = true, icon = 'ﬀ'},
+			[vim.diagnostic.severity.ERROR] = {enabled = false},
 			[vim.diagnostic.severity.WARN] = {enabled = false},
 			[vim.diagnostic.severity.INFO] = {enabled = false},
-			[vim.diagnostic.severity.HINT] = {enabled = true},
+			[vim.diagnostic.severity.HINT] = {enabled = false},
 		},
 		gitsigns = {
-			added = {enabled = true, icon = ''},
-			changed = {enabled = true, icon = ''},
-			deleted = {enabled = true, icon = ''},
+			added = {enabled = false, icon = ''},
+			changed = {enabled = false, icon = ''},
+			deleted = {enabled = false, icon = ''},
 		},
 		filetype = {
 			-- Sets the icon's highlight group.
@@ -63,7 +63,7 @@ require'barbar'.setup {
 		-- Configure the icons on the bufferline based on the visibility of a buffer.
 		-- Supports all the base icon options, plus `modified` and `pinned`.
 		alternate = {filetype = {enabled = false}},
-		current = {buffer_index = true},
+		current = {buffer_index = false},
 		inactive = {button = '×'},
 		visible = {modified = {buffer_number = false}},
 	},
@@ -91,7 +91,7 @@ require'barbar'.setup {
 	-- Set the filetypes which barbar will offset itself for
 	sidebar_filetypes = {
 		-- Use the default values: {event = 'BufWinLeave', text = nil}
-		NvimTree = true,
+		NvimTree = true
 	},
 
 	-- New buffer letters are assigned in this order. This order is

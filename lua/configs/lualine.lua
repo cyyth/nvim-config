@@ -1,17 +1,27 @@
+local colors = {
+	darkgray = "#16161d",
+	-- gray = "#727169",
+	gray = "#96958a",
+	-- bg = nil,
+	-- bg = "#16161D",
+	bg = "#13131a",
+	normal = "#7e9cd8",
+	insert = "#98bb6c",
+	visual = "#a9a1e1",
+	replace = "#e46876",
+	command = "#e6c384",
+	yellow = '#ECBE7B',
+	cyan = '#008080',
+	darkblue = '#081633',
+	green = '#98be65',
+	orange = '#FF8800',
+	violet = '#a9a1e1',
+	magenta = '#c678dd',
+	blue = '#51afef',
+	red = '#ec5f67'
+}
+
 local theme = function()
-	local colors = {
-		darkgray = "#16161d",
-		-- gray = "#727169",
-		gray = "#96958a",
-		-- bg = nil,
-		-- bg = "#16161D",
-		bg = "#13131a",
-		normal = "#7e9cd8",
-		insert = "#98bb6c",
-		visual = "#a9a1e1",
-		replace = "#e46876",
-		command = "#e6c384",
-	}
 	return {
 		inactive = {
 			a = { fg = colors.gray, bg = colors.bg, gui = "bold" },
@@ -47,13 +57,13 @@ local theme = function()
 end
 
 
-require('lualine').setup {
+local config = {
 	options = {
 		icons_enabled = true,
 		theme = theme(),
 		component_separators = { left = '', right = ''},
 		section_separators = { left = '', right = ''},
-		disabled_filetypes = { 'packer', 'NvimTree'
+		disabled_filetypes = { 'packer', 'NvimTree', 'aerial'
 	},
 	ignore_focus = {},
 	always_divide_middle = true,
@@ -93,19 +103,24 @@ require('lualine').setup {
 				modified = '',      -- Text to show when the file is modified.
 				readonly = '',      -- Text to show when the file is non-modifiable or readonly.
 				unnamed = '[No Name]', -- Text to show for unnamed buffers.
-				newfile = '󰛄',     -- Text to show for newly created file before first write
+				newfile = '[New]',     -- Text to show for newly created file before first write
 			}
 		}
 	},
     lualine_x = {
-		'encoding',
-		{'fileformat',
-		symbols = {
-			unix = 'unix',
-			dos = 'dos',
-			mac = 'mac'
-			}
+		'lsp_progress',
+		{
+			'aerial',
+			sep = ' 󰅂 '
 		},
+		-- 'encoding',
+		-- {'fileformat',
+		-- symbols = {
+		-- 	unix = 'unix',
+		-- 	dos = 'dos',
+		-- 	mac = 'mac'
+		-- 	}
+		-- },
 	},
     lualine_y = {
 		-- {'filetype',
@@ -114,7 +129,7 @@ require('lualine').setup {
 		-- 	icon = { align = 'right' }
 		-- }
 	},
-    -- lualine_y = {'progress'},
+    lualine_y = { 'progress'},
     lualine_z = {'location'}
   },
   inactive_sections = {
@@ -130,3 +145,5 @@ require('lualine').setup {
   inactive_winbar = {},
   extensions = {}
 }
+
+require('lualine').setup(config)

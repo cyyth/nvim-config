@@ -6,23 +6,30 @@ return require('packer').startup(function(use)
 	-- themes
 	use 'navarasu/onedark.nvim'
 	use 'folke/tokyonight.nvim'
-
 	use 'nvim-tree/nvim-web-devicons'
+
 	-- Git
 	use 'lewis6991/gitsigns.nvim'
 
 	-- User interface
-	use 'nvim-lualine/lualine.nvim'
-	use 'romgrk/barbar.nvim'
-	use 'nvim-tree/nvim-tree.lua'
+	use 'nvim-lualine/lualine.nvim' -- status line
+	use 'arkav/lualine-lsp-progress'
+	use 'romgrk/barbar.nvim' -- buffer bar
+	use 'nvim-tree/nvim-tree.lua' -- file explorer
 	use 'folke/which-key.nvim'
-	use 'lukas-reineke/indent-blankline.nvim'
+	use 'lukas-reineke/indent-blankline.nvim' -- indent line
+	use 'rcarriga/nvim-notify'
+	use {
+		'stevearc/aerial.nvim',
+		config = function() require('aerial').setup() end
+	}
 
 	-- Quality of life
 	use {
 		'nvim-telescope/telescope.nvim', branch = '0.1.x',
 		requires = { {'nvim-lua/plenary.nvim'} }
 	}
+	use 'norcalli/nvim-colorizer.lua'
 	use 'machakann/vim-highlightedyank'
 	use 'numToStr/Comment.nvim'
 

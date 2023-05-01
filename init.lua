@@ -9,6 +9,8 @@ require("configs.comment")
 require("configs.tree")
 require("configs.lsp")
 require("configs.which-key")
+require("configs.bar")
+require("configs.aerial")
 -- require("configs.notify")
 
 local indent = 4
@@ -51,3 +53,6 @@ vim.opt.list = true
 vim.opt.smartcase = true
 vim.opt.showbreak = '↳ '
 vim.opt.colorcolumn = '80'
+
+-- Small Plugins
+require('colorizer').setup()
