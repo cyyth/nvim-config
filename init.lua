@@ -29,37 +29,36 @@ vim.opt.wrap = false
 vim.opt.writebackup = false
 vim.opt.splitright = true -- split the screen on the right
 vim.opt.splitbelow = true -- split the screen on the botton
-vim.opt.showmode = false -- no mode
+vim.opt.showmode = false  -- no mode
 vim.opt.textwidth = 0
 vim.opt.cmdheight = 1
 vim.opt.clipboard = 'unnamedplus' -- universal clipboard
 vim.opt.termguicolors = true
 
 -- Italics
-vim.cmd[[
+vim.cmd [[
     set t_ZH=^[[3m
     set t_ZR=^[[23m
 ]]
 
-vim.opt.fillchars='eob: ' -- remove tilde at the eob
+vim.opt.fillchars = 'eob: ' -- remove tilde at the eob
 -- vim.opt.listchars:append({ tab = ' ' })
 vim.opt.listchars:append({ trail = '•' })
 vim.opt.listchars:append({ eol = '↲' })
-vim.opt.listchars:append({ nbsp = '␣'})
+vim.opt.listchars:append({ nbsp = '␣' })
 vim.opt.listchars:append({ extends = '›' })
 vim.opt.listchars:append({ precedes = '‹' })
 vim.opt.list = true
 
 vim.opt.smartcase = true
 vim.opt.showbreak = '↳ '
-vim.opt.colorcolumn = {'100'}
+vim.opt.colorcolumn = { '100' }
 
-vim.cmd[[
+vim.cmd [[
 	let g:latex_to_unicode_tab = "insert"
 	]]
 
 -- Small Plugins
 require('colorizer').setup()
-require('virt-column').setup({char = "│"})
-vim.cmd[[ highlight VirtColumn guifg=#28282f ]]
-
+require('virt-column').setup({ char = "│" })
+vim.cmd [[ highlight VirtColumn guifg=#28282f ]]

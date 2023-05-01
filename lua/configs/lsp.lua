@@ -5,21 +5,23 @@ lsp.preset("recommended")
 lsp.ensure_installed({
 	'tsserver',
 	'eslint',
-	'lua_ls', -- lua
+	'lua_ls',     -- lua
 	'rust_analyzer', --rust
-	'clangd', -- cpp and c
-	'cmake', --cmake
-	'julials', --julia
-	'marksman', -- markdown
-	'texlab', -- latex
-	'pylsp', -- python
-	'lemminx', --xml
-	'yamlls', --YAML
-	'jsonls', --json
-	'html', --html
+	'bashls',
+	'clangd',     -- cpp and c
+	'cmake',      --cmake
+	'julials',    --julia
+	'marksman',   -- markdown
+	'texlab',     -- latex
+	'pylsp',      -- python
+	'lemminx',    --xml
+	'yamlls',     --YAML
+	'jsonls',     --json
+	'html',       --html
 })
 
-lsp.set_sign_icons({ -- hide all the sign icons
+lsp.set_sign_icons({
+                     -- hide all the sign icons
 	error = '',
 	warn = '',
 	hint = '',
@@ -39,10 +41,10 @@ cmp.setup({
 	mapping = {
 		['<Tab>'] = cmp_action.tab_complete(),
 		['<S-Tab>'] = cmp_action.select_prev_or_fallback(),
-		['<CR>'] = cmp.mapping.confirm({select = false})
+		['<CR>'] = cmp.mapping.confirm({ select = false })
 	},
 	formatting = {
-		fields = {'abbr', 'kind', 'menu'},
+		fields = { 'abbr', 'kind', 'menu' },
 		format = require('lspkind').cmp_format({
 			mode = 'symbol',
 			maxwidth = 50,
