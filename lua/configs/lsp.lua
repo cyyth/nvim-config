@@ -43,13 +43,12 @@ cmp.setup({
 	mapping = {
 		['<Tab>'] = cmp_action.tab_complete(),
 		['<S-Tab>'] = cmp_action.select_prev_or_fallback(),
-		['<CR>'] = cmp.mapping.confirm({ select = false })
 	},
 	formatting = {
 		fields = { 'abbr', 'kind', 'menu' },
 		format = require('lspkind').cmp_format({
-			mode = 'symbol',
-			maxwidth = 50,
+			mode = 'symbol_text',
+			maxwidth = 40,
 			ellipsis_char = '...',
 		})
 	},

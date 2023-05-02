@@ -25,7 +25,7 @@ return require('lazy').setup({
 	},                          -- fuzzy finder
 	'norcalli/nvim-colorizer.lua', -- show hex color on the editor
 	'numToStr/Comment.nvim',    -- useful commenter
-	'ggandor/leap.nvim', -- better jumping (leaping)
+	'ggandor/leap.nvim',        -- better jumping (leaping)
 
 	-- Extra languages support
 	'JuliaEditorSupport/julia-vim', -- supports latex to unicode
@@ -56,6 +56,7 @@ return require('lazy').setup({
 			{ 'hrsh7th/nvim-cmp' },         -- Required
 			{ 'hrsh7th/cmp-nvim-lsp' },     -- Required
 			{ 'hrsh7th/cmp-path' },         -- Optional
+			{ 'hrsh7th/cmp-nvim-lua' },     -- Optional
 			{ 'L3MON4D3/LuaSnip' },         -- Required
 		}                                   -- All lsp functions
 	},
