@@ -41,6 +41,7 @@ vim.cmd [[
     set t_ZR=^[[23m
 ]]
 
+-- Editor Appearance
 vim.opt.fillchars = 'eob: ' -- remove tilde at the eob
 -- vim.opt.listchars:append({ tab = ' ' })
 vim.opt.listchars:append({ trail = '•' })
