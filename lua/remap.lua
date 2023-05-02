@@ -1,3 +1,7 @@
+-- change the leader key to '\'
+vim.g.mapleader = "\\"
+vim.g.maplocalleader = "\\"
+
 -- move between splits
 vim.keymap.set("n", "<C-h>", "<C-w>h")
 vim.keymap.set("n", "<C-j>", "<C-w>j")

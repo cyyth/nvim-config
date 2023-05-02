@@ -1,3 +1,4 @@
+-- Lazy bootstrapping
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 if not vim.loop.fs_stat(lazypath) then
 	vim.fn.system({
@@ -12,9 +13,6 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 -- Set the leader key before loading lazy
-vim.g.mapleader = "\\"
-vim.g.maplocalleader = "\\"
-
 require("remap")   -- General reamapping
 require("plugins") -- Plugins manager
 
@@ -76,6 +74,10 @@ vim.opt.colorcolumn = { '100' }
 
 vim.cmd [[
 	let g:latex_to_unicode_tab = "insert"
+	augroup highlight_yank
+		autocmd!
+		au TextYankPost * silent! lua vim.highlight.on_yank { higroup='IncSearch', timeout=600 }
+	augroup END
 	]]
 
 -- Small Plugins

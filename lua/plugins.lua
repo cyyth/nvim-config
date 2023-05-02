@@ -1,40 +1,38 @@
 return require('lazy').setup({
 	-- themes
+	'nvim-tree/nvim-web-devicons', -- glyps support for many plugins
 	'navarasu/onedark.nvim',
-	'folke/tokyonight.nvim',
-	'nvim-tree/nvim-web-devicons',
 	'EdenEast/nightfox.nvim',
-	{ 'projekt0n/github-nvim-theme', tag = 'v0.0.7' },
 
 	-- Git integration
-	'lewis6991/gitsigns.nvim',
+	'lewis6991/gitsigns.nvim', -- git status on the gutter
 
 	-- User interface
 	'nvim-lualine/lualine.nvim',        -- status line
-	'arkav/lualine-lsp-progress',
+	'arkav/lualine-lsp-progress',       -- show the lsp progress on lualine
 	'romgrk/barbar.nvim',               -- buffer bar
 	'nvim-tree/nvim-tree.lua',          -- file explorer
-	'folke/which-key.nvim',
+	'folke/which-key.nvim',             -- remapping hotkeys and naming them
 	'lukas-reineke/indent-blankline.nvim', -- indent line
-	'lukas-reineke/virt-column.nvim', -- char limit line
-	'rcarriga/nvim-notify',
-	'stevearc/aerial.nvim',
+	'lukas-reineke/virt-column.nvim',   -- char limit line
+	'rcarriga/nvim-notify',             -- fancy notification
+	'stevearc/aerial.nvim',             -- symbols tree and navigation
 
 	-- Quality of life
 	{
 		'nvim-telescope/telescope.nvim',
 		branch = '0.1.x',
 		dependencies = { { 'nvim-lua/plenary.nvim' } }
-	},
-	'norcalli/nvim-colorizer.lua',
-	'machakann/vim-highlightedyank',
-	'numToStr/Comment.nvim',
+	},                          -- fuzzy finder
+	'norcalli/nvim-colorizer.lua', -- show hex color on the editor
+	'numToStr/Comment.nvim',    -- useful commenter
 
 	-- Extra languages support
-	'JuliaEditorSupport/julia-vim',
+	'JuliaEditorSupport/julia-vim', -- supports latex to unicode
 
-	-- LSP and Treesitter
-	'onsails/lspkind.nvim',
+	-- LSP, completion and Treesitter
+	'onsails/lspkind.nvim', -- lsp snippet glyps
+	'hrsh7th/cmp-path',
 	{
 		'nvim-treesitter/nvim-treesitter',
 		build = function()
@@ -59,6 +57,6 @@ return require('lazy').setup({
 			{ 'hrsh7th/nvim-cmp' },         -- Required
 			{ 'hrsh7th/cmp-nvim-lsp' },     -- Required
 			{ 'L3MON4D3/LuaSnip' },         -- Required
-		}
+		}                                   -- All lsp functions
 	},
 })

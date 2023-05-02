@@ -1,2 +1,2 @@
 # Neovim Config
-![alt text](asset/ros-img.png)
+![alt text](asset/editor.png)
