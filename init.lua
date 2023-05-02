@@ -85,7 +85,6 @@ require('colorizer').setup()
 require('virt-column').setup({ char = "│" })
 require('indent_blankline').setup {
 	use_treesitter = true,
-
 }
 vim.api.nvim_set_hl(0, 'IndentBlanklineChar', { fg = '#28282f' })
 vim.api.nvim_set_hl(0, 'VirtColumn', { fg = '#28282f' })

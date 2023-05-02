@@ -1,3 +1,8 @@
+-- setup web-devicons
+require('nvim-web-devicons').setup({
+	color_icons = true,
+})
+
 require('onedark').setup {
 	style = 'dark',
 	transparent = true,
