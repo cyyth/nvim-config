@@ -3,10 +3,6 @@ local wk = require("which-key")
 wk.setup({
 	plugins = {
 		presets = {
-			operator = false,
-			motions = false,
-			windows = false,
-			nav = false,
 		},
 	}
 })
