@@ -4,17 +4,17 @@ require('aerial').setup({
 	show_guides = true,
 	guides = {
 		-- When the child item has a sibling below it
-		mid_item = "├─",
+		mid_item = '├─',
 		-- When the child item is the last in the list
-		last_item = "└─",
+		last_item = '└─',
 		-- When there are nested child guides to the right
-		nested_top = "│ ",
+		nested_top = '│ ',
 		-- Raw indentation
-		whitespace = "  ",
+		whitespace = '  ',
 	},
 	-- Options for the floating nav windows
 	nav = {
-		border = "rounded",
+		border = 'rounded',
 		-- max_height = 0.9,
 		-- min_height = { 10, 0.1 },
 		-- max_width = 0.5,
@@ -22,13 +22,13 @@ require('aerial').setup({
 		autojump = true,
 		preview = false,
 		keymaps = {
-			["<CR>"] = "actions.jump",
-			["<2-LeftMouse>"] = "actions.jump",
-			["|"] = "actions.jump_vsplit",
-			["-"] = "actions.jump_split",
-			["h"] = "actions.left",
-			["l"] = "actions.right",
-			["<esc>"] = "actions.close",
+			['<CR>'] = 'actions.jump',
+			['<2-LeftMouse>'] = 'actions.jump',
+			['|'] = 'actions.jump_vsplit',
+			['-'] = 'actions.jump_split',
+			['h'] = 'actions.left',
+			['l'] = 'actions.right',
+			['<esc>'] = 'actions.close',
 		},
 	},
 

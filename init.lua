@@ -1,41 +1,41 @@
 -- Lazy bootstrapping
-local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
+local lazypath = vim.fn.stdpath('data') .. '/lazy/lazy.nvim'
 if not vim.loop.fs_stat(lazypath) then
 	vim.fn.system({
-		"git",
-		"clone",
-		"--filter=blob:none",
-		"https://github.com/folke/lazy.nvim.git",
-		"--branch=stable", -- latest stable release
+		'git',
+		'clone',
+		'--filter=blob:none',
+		'https://github.com/folke/lazy.nvim.git',
+		'--branch=stable', -- latest stable release
 		lazypath,
 	})
 end
 vim.opt.rtp:prepend(lazypath)
 
 -- Set the leader key before loading lazy
-require("remap")   -- General reamapping
-require("plugins") -- Plugins manager
+require('remap')   -- General reamapping
+require('plugins') -- Plugins manager
 
 -- Only in vscode
-require("configs.comment")
-require("configs.which-key")
+require('configs.comment')
+require('configs.which-key')
 require('leap').add_default_mappings()
 
 if not vim.g.vscode then -- These only load when we are not in vscode
-	require("configs.telescope")
-	require("configs.treesitter")
-	require("configs.colorscheme")
-	require("configs.gitsigns")
-	require("configs.lualine")
-	require("configs.tree")
-	require("configs.lsp")
-	require("configs.bar")
-	require("configs.aerial")
-	require("configs.notify")
+	require('configs.telescope')
+	require('configs.treesitter')
+	require('configs.colorscheme')
+	require('configs.gitsigns')
+	require('configs.lualine')
+	require('configs.tree')
+	require('configs.lsp')
+	require('configs.bar')
+	require('configs.aerial')
+	require('configs.notify')
 
 	-- Small Plugins
 	require('colorizer').setup()
-	require('virt-column').setup({ char = "│" })
+	require('virt-column').setup({ char = '│' })
 	vim.api.nvim_set_hl(0, 'VirtColumn', { fg = '#28282f' })
 end
 

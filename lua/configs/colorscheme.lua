@@ -21,9 +21,9 @@ require('nightfox').setup({
 		transparent = true,
 		terminal_colors = true,
 		styles = {
-			comments = "italic",
-			keywords = "bold,italic",
-			types = "bold"
+			comments = 'italic',
+			keywords = 'bold,italic',
+			types = 'bold'
 		},
 		inverse = {
 			match_paren = false,
@@ -31,12 +31,12 @@ require('nightfox').setup({
 	},
 	palettes = {
 		all = {
-			bg0 = "#17171e",
-			fg3 = "#373a44",
-			bg3 = "#23292f",
+			bg0 = '#17171e',
+			fg3 = '#373a44',
+			bg3 = '#23292f',
 		}
 	},
 })
 
-vim.cmd("colorscheme nordfox")
+vim.cmd('colorscheme nordfox')
 -- require('onedark').load()
