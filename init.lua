@@ -1,5 +1,24 @@
-require("remap")
-require("plugins")
+local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
+if not vim.loop.fs_stat(lazypath) then
+	vim.fn.system({
+		"git",
+		"clone",
+		"--filter=blob:none",
+		"https://github.com/folke/lazy.nvim.git",
+		"--branch=stable", -- latest stable release
+		lazypath,
+	})
+end
+vim.opt.rtp:prepend(lazypath)
+
+-- Set the leader key before loading lazy
+vim.g.mapleader = "\\"
+vim.g.maplocalleader = "\\"
+
+require("remap")   -- General reamapping
+require("plugins") -- Plugins manager
+
+-- Configs for plugins
 require("configs.telescope")
 require("configs.treesitter")
 require("configs.colorscheme")
@@ -11,7 +30,7 @@ require("configs.lsp")
 require("configs.which-key")
 require("configs.bar")
 require("configs.aerial")
--- require("configs.notify")
+require("configs.notify")
 
 local indent = 4
 vim.opt.tabstop = indent
@@ -62,4 +81,9 @@ vim.cmd [[
 -- Small Plugins
 require('colorizer').setup()
 require('virt-column').setup({ char = "│" })
-vim.cmd [[ highlight VirtColumn guifg=#28282f ]]
+require('indent_blankline').setup {
+	use_treesitter = true,
+
+}
+vim.api.nvim_set_hl(0, 'IndentBlanklineChar', { fg = '#28282f' })
+vim.api.nvim_set_hl(0, 'VirtColumn', { fg = '#28282f' })

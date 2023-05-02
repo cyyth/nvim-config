@@ -28,7 +28,7 @@ require('nightfox').setup({
 		all = {
 			bg0 = "#17171e",
 			fg3 = "#373a44",
-			bg3 = "#23292f"
+			bg3 = "#23292f",
 		}
 	},
 })

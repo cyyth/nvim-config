@@ -21,7 +21,7 @@ lsp.ensure_installed({
 })
 
 lsp.set_sign_icons({
-                     -- hide all the sign icons
+	-- hide all the sign icons
 	error = '',
 	warn = '',
 	hint = '',
@@ -35,8 +35,8 @@ local cmp_action = require('lsp-zero').cmp_action()
 
 cmp.setup({
 	window = {
-		completion = cmp.config.window.bordered(),
-		documentation = cmp.config.window.bordered()
+		completion = cmp.config.window.bordered({ border = 'rounded' }),
+		documentation = cmp.config.window.bordered({ border = 'rounded' })
 	},
 	mapping = {
 		['<Tab>'] = cmp_action.tab_complete(),

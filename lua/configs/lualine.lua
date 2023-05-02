@@ -60,8 +60,8 @@ end
 local my_filename = {
 	'filename',
 	file_status = true, -- Displays file status (readonly status, modified status)
-	newfile_status = true, -- Display new file status (new file means no write after created)
-	path = 3,           -- 0: Just the filename
+	newfile_status = false, -- Display new file status (new file means no write after created)
+	path = 1,           -- 0: Just the filename
 	-- 1: Relative path
 	-- 2: Absolute path
 	-- 3: Absolute path, with tilde as the home directory
@@ -97,7 +97,7 @@ local my_lsp_progress = {
 		message = { commenced = 'In Progress', completed = 'Completed' },
 	},
 	display_components = { 'spinner', 'lsp_client_name', { 'title', 'percentage', 'message' } },
-	timer = { progress_enddelay = 5000, spinner = 5000, lsp_client_name_enddelay = 8000 },
+	timer = { progress_enddelay = 6000, spinner = 6000, lsp_client_name_enddelay = 6000 },
 	spinner_symbols = { '🌑', '🌒', '🌓', '🌔', '🌕', '🌖', '🌗', '🌘' },
 }
 
@@ -124,6 +124,7 @@ local config = {
 	sections = {
 		lualine_a = { 'mode' },
 		lualine_b = {
+			my_filename,
 			{
 				'branch',
 				icon = '',
@@ -135,28 +136,17 @@ local config = {
 				'diff',
 				colored = true,
 				symbols = { added = '󰐙 ', modified = '󰝶 ', removed = '󰍷 ' },
-			}
+			},
+			{}
 		},
 		lualine_c = {},
 		lualine_x = {
 			my_lsp_progress,
-			-- 'encoding',
-			-- {'fileformat',
-			-- symbols = {
-			-- 	unix = 'unix',
-			-- 	dos = 'dos',
-			-- 	mac = 'mac'
-			-- 	}
-			-- },
 		},
-		-- lualine_y = {
-		-- {'filetype',
-		-- 	colored = false,
-		-- 	icon_only = false,
-		-- 	icon = { align = 'right' }
-		-- }
-		-- },
-		lualine_y = { 'progress' },
+		lualine_y = {
+			'diagnostics',
+			'progress',
+		},
 		lualine_z = { 'location' }
 	},
 	inactive_sections = {
@@ -176,7 +166,7 @@ local config = {
 				sep = ' 󰅂 '
 			},
 		},
-		lualine_y = { 'diagnostics' },
+		lualine_y = {},
 		lualine_z = {},
 	},
 	inactive_winbar = {
@@ -186,7 +176,7 @@ local config = {
 				sep = ' 󰅂 '
 			},
 		},
-		lualine_y = { 'diagnostics' },
+		lualine_y = {},
 	},
 	extensions = {}
 }
