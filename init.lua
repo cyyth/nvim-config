@@ -16,19 +16,28 @@ vim.opt.rtp:prepend(lazypath)
 require("remap")   -- General reamapping
 require("plugins") -- Plugins manager
 
--- Configs for plugins
-require("configs.telescope")
-require("configs.treesitter")
-require("configs.colorscheme")
-require("configs.gitsigns")
-require("configs.lualine")
+-- Only in vscode
 require("configs.comment")
-require("configs.tree")
-require("configs.lsp")
 require("configs.which-key")
-require("configs.bar")
-require("configs.aerial")
-require("configs.notify")
+require('leap').add_default_mappings()
+
+if not vim.g.vscode then -- These only load when we are not in vscode
+	require("configs.telescope")
+	require("configs.treesitter")
+	require("configs.colorscheme")
+	require("configs.gitsigns")
+	require("configs.lualine")
+	require("configs.tree")
+	require("configs.lsp")
+	require("configs.bar")
+	require("configs.aerial")
+	require("configs.notify")
+
+	-- Small Plugins
+	require('colorizer').setup()
+	require('virt-column').setup({ char = "│" })
+	vim.api.nvim_set_hl(0, 'VirtColumn', { fg = '#28282f' })
+end
 
 local indent = 4
 vim.opt.tabstop = indent
@@ -73,14 +82,11 @@ vim.opt.showbreak = '↳ '
 vim.opt.colorcolumn = { '100' }
 
 vim.cmd [[
+	" LaTeX to unicode only in insert mode
 	let g:latex_to_unicode_tab = "insert"
+	" Highlight yank
 	augroup highlight_yank
 		autocmd!
 		au TextYankPost * silent! lua vim.highlight.on_yank { higroup='IncSearch', timeout=600 }
 	augroup END
 	]]
-
--- Small Plugins
-require('colorizer').setup()
-require('virt-column').setup({ char = "│" })
-vim.api.nvim_set_hl(0, 'VirtColumn', { fg = '#28282f' })

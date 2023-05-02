@@ -25,6 +25,7 @@ return require('lazy').setup({
 	},                          -- fuzzy finder
 	'norcalli/nvim-colorizer.lua', -- show hex color on the editor
 	'numToStr/Comment.nvim',    -- useful commenter
+	'ggandor/leap.nvim', -- better jumping (leaping)
 
 	-- Extra languages support
 	'JuliaEditorSupport/julia-vim', -- supports latex to unicode
