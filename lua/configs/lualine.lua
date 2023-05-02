@@ -2,6 +2,7 @@ local colors = {
 	darkgray = "#16161d",
 	-- gray = "#727169",
 	gray = "#96958a",
+	white = "#eeeeee",
 	-- bg = nil,
 	bg = "#17171e",
 	-- bg = "#13131a",
@@ -76,6 +77,30 @@ local my_filename = {
 	}
 }
 
+local my_lsp_progress = {
+	'lsp_progress',
+	colors = {
+		percentage      = colors.gray,
+		title           = colors.gray,
+		message         = colors.gray,
+		spinner         = colors.green,
+		lsp_client_name = colors.green,
+		use             = true,
+	},
+	separators = {
+		component = ' ',
+		progress = ' | ',
+		percentage = { pre = '', post = '%% ' },
+		title = { pre = '', post = ': ' },
+		lsp_client_name = { pre = '', post = ' ' },
+		spinner = { pre = '', post = '' },
+		message = { commenced = 'In Progress', completed = 'Completed' },
+	},
+	display_components = { 'spinner', 'lsp_client_name', { 'title', 'percentage', 'message' } },
+	timer = { progress_enddelay = 5000, spinner = 8000, lsp_client_name_enddelay = 8000 },
+	spinner_symbols = { '🌑', '🌒', '🌓', '🌔', '🌕', '🌖', '🌗', '🌘' },
+}
+
 local config = {
 	options = {
 		icons_enabled = true,
@@ -114,7 +139,7 @@ local config = {
 		},
 		lualine_c = {},
 		lualine_x = {
-			'lsp_progress',
+			my_lsp_progress,
 			-- 'encoding',
 			-- {'fileformat',
 			-- symbols = {
