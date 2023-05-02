@@ -9,14 +9,17 @@ require("nvim-tree").setup({
 		width = 28,
 	},
 	renderer = {
-		root_folder_modifier = ":t",
+		root_folder_modifier = ":~",
+		indent_markers = {
+			enable = true,
+		},
 		icons = {
 			glyphs = {
 				default = "󰈙",
 				symlink = "󱅷",
 				folder = {
-					arrow_open = "",
-					arrow_closed = "",
+					arrow_open = "󰅀",
+					arrow_closed = "󰅂",
 					default = "",
 					open = "",
 					empty = "",
