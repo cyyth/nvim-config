@@ -97,7 +97,7 @@ local my_lsp_progress = {
 		message = { commenced = 'In Progress', completed = 'Completed' },
 	},
 	display_components = { 'spinner', 'lsp_client_name', { 'title', 'percentage', 'message' } },
-	timer = { progress_enddelay = 5000, spinner = 8000, lsp_client_name_enddelay = 8000 },
+	timer = { progress_enddelay = 5000, spinner = 5000, lsp_client_name_enddelay = 8000 },
 	spinner_symbols = { '🌑', '🌒', '🌓', '🌔', '🌕', '🌖', '🌗', '🌘' },
 }
 
