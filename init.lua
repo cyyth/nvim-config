@@ -60,7 +60,7 @@ vim.cmd [[
 
 -- Editor Appearance
 vim.opt.fillchars = 'eob: ' -- remove tilde at the eob
--- vim.opt.listchars:append({ tab = ' ' })
+vim.opt.listchars:append({ tab = '│ ' })
 vim.opt.listchars:append({ trail = '•' })
 vim.opt.listchars:append({ eol = '↲' })
 vim.opt.listchars:append({ nbsp = '␣' })
@@ -83,8 +83,4 @@ vim.cmd [[
 -- Small Plugins
 require('colorizer').setup()
 require('virt-column').setup({ char = "│" })
-require('indent_blankline').setup {
-	use_treesitter = true,
-}
-vim.api.nvim_set_hl(0, 'IndentBlanklineChar', { fg = '#28282f' })
 vim.api.nvim_set_hl(0, 'VirtColumn', { fg = '#28282f' })

@@ -8,15 +8,14 @@ return require('lazy').setup({
 	'lewis6991/gitsigns.nvim', -- git status on the gutter
 
 	-- User interface
-	'nvim-lualine/lualine.nvim',        -- status line
-	'arkav/lualine-lsp-progress',       -- show the lsp progress on lualine
-	'romgrk/barbar.nvim',               -- buffer bar
-	'nvim-tree/nvim-tree.lua',          -- file explorer
-	'folke/which-key.nvim',             -- remapping hotkeys and naming them
-	'lukas-reineke/indent-blankline.nvim', -- indent line
-	'lukas-reineke/virt-column.nvim',   -- char limit line
-	'rcarriga/nvim-notify',             -- fancy notification
-	'stevearc/aerial.nvim',             -- symbols tree and navigation
+	'nvim-lualine/lualine.nvim',   -- status line
+	'arkav/lualine-lsp-progress',  -- show the lsp progress on lualine
+	'romgrk/barbar.nvim',          -- buffer bar
+	'nvim-tree/nvim-tree.lua',     -- file explorer
+	'folke/which-key.nvim',        -- remapping hotkeys and naming them
+	'lukas-reineke/virt-column.nvim', -- char limit line
+	'rcarriga/nvim-notify',        -- fancy notification
+	'stevearc/aerial.nvim',        -- symbols tree and navigation
 
 	-- Quality of life
 	{
@@ -32,7 +31,6 @@ return require('lazy').setup({
 
 	-- LSP, completion and Treesitter
 	'onsails/lspkind.nvim', -- lsp snippet glyps
-	'hrsh7th/cmp-path',
 	{
 		'nvim-treesitter/nvim-treesitter',
 		build = function()
@@ -56,6 +54,7 @@ return require('lazy').setup({
 			-- Autocompletion
 			{ 'hrsh7th/nvim-cmp' },         -- Required
 			{ 'hrsh7th/cmp-nvim-lsp' },     -- Required
+			{ 'hrsh7th/cmp-path' },         -- Optional
 			{ 'L3MON4D3/LuaSnip' },         -- Required
 		}                                   -- All lsp functions
 	},

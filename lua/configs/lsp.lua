@@ -18,6 +18,8 @@ lsp.ensure_installed({
 	'yamlls',     --YAML
 	'jsonls',     --json
 	'html',       --html
+	'docker_compose_language_service',
+	'dockerls',
 })
 
 lsp.set_sign_icons({

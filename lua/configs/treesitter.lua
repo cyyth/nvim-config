@@ -16,7 +16,8 @@ require('nvim-treesitter.configs').setup {
 		"yaml",
 		"json",
 		"cmake",
-		"bash"
+		"bash",
+		"dockerfile"
 	},
 
 	sync_install = true,
