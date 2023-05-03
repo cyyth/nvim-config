@@ -64,10 +64,10 @@ vim.cmd [[
 	augroup END
 
 	" Set wrap on .tex file
-	augroup WrapLineInTeXFile
+	augroup WrapLineInTextFile
 		autocmd!
 		autocmd FileType tex setlocal wrap
-		autocmd FileType bib setlocal wrap
+		autocmd FileType markdown setlocal wrap
 	augroup END
 	]]
 
