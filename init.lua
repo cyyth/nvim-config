@@ -20,7 +20,6 @@ vim.opt.shiftwidth = indent
 vim.opt.softtabstop = indent
 vim.opt.smarttab = true
 vim.opt.encoding = 'utf8'
-vim.opt.wrap = false
 vim.opt.wrapscan = true
 vim.opt.writebackup = false
 vim.opt.clipboard = 'unnamedplus' -- universal clipboard
@@ -44,7 +43,8 @@ vim.opt.showbreak = '↳ '
 vim.opt.smartcase = true
 vim.opt.showmode = false -- no mode
 vim.opt.termguicolors = true
-vim.opt.textwidth = 0
+vim.opt.wrap = false
+vim.opt.textwidth = 80
 vim.wo.cursorline = true
 
 -- Ruler and number configs
@@ -52,19 +52,22 @@ vim.opt.ruler = true
 vim.opt.number = true -- show line number
 vim.opt.relativenumber = true
 
--- Italics fix
 vim.cmd [[
+	" Italics fix
     set t_ZH=^[[3m
     set t_ZR=^[[23m
-]]
 
-vim.cmd [[
-	" LaTeX to unicode only in insert mode
-	let g:latex_to_unicode_tab = "insert"
 	" Highlight yank
 	augroup highlight_yank
 		autocmd!
 		au TextYankPost * silent! lua vim.highlight.on_yank { higroup='IncSearch', timeout=600 }
+	augroup END
+
+	" Set wrap on .tex file
+	augroup WrapLineInTeXFile
+		autocmd!
+		autocmd FileType tex setlocal wrap
+		autocmd FileType bib setlocal wrap
 	augroup END
 	]]
 
@@ -89,6 +92,7 @@ if not vim.g.vscode then
 	require('configs.aerial')
 	require('configs.notify')
 	require('configs.lsp')
+	require('configs.tex')
 
 	-- Small Plugins
 	require('colorizer').setup()

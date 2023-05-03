@@ -68,5 +68,4 @@ wk.register({
 wk.register({
 	[','] = 'Aerial Next symbols',
 	m = 'Aerial Next symbols',
-	['<C-space>'] = { 'LaTeX to Unicode' },
 })

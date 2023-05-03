@@ -1,8 +1,8 @@
 return require('lazy').setup({
-	-- themes
+	-- Colorscheme
 	'nvim-tree/nvim-web-devicons', -- glyps support for many plugins
-	'navarasu/onedark.nvim',
-	'EdenEast/nightfox.nvim',
+	{ 'navarasu/onedark.nvim',  lazy = true },
+	{ 'EdenEast/nightfox.nvim', lazy = false },
 
 	-- Git integration
 	'lewis6991/gitsigns.nvim', -- git status on the gutter
@@ -29,6 +29,9 @@ return require('lazy').setup({
 
 	-- Extra languages support
 	'JuliaEditorSupport/julia-vim', -- supports latex to unicode
+
+	-- LaTeX editor
+	'lervag/vimtex', -- filetype and syntacx plugin for LaTeX
 
 	-- LSP, completion and Treesitter
 	'onsails/lspkind.nvim', -- lsp snippet glyps
