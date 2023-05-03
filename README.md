@@ -8,7 +8,8 @@ Other frequently updated Linux distrobution should work as well.
 ### Windows
 Download the latest Neovim [0.9]. Then clone this repo. and rename this repository into C:\Users\<USER>\AppData\Local\nvim. After installing all the dependencies, Lazy should install all the plugin automagically.
 - You probably need to install gcc from (https://www.msys2.org/);
-- and npm as well (https://nodejs.org/en/download).
+- and npm as well (https://nodejs.org/en/download);
+- and ofcourse Python 3 and Git if you do not have those already.
 These are needed by the LSP.
 
 ![alt text](asset/editor.png)
