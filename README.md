@@ -12,4 +12,6 @@ Download the latest Neovim [0.9]. Then clone this repo. and rename this reposito
 - and ofcourse Python 3 and Git if you do not have those already.
 These are needed by the LSP.
 
+Lastly for any operating system, get you favorite Nerd Font from https://www.nerdfonts.com/font-downloads to make icons and glyps show correctly.
+
 ![alt text](asset/editor.png)
