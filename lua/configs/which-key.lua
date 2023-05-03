@@ -9,25 +9,54 @@ wk.setup({
 
 -- User Interface
 wk.register({
-	['<leader>'] = { '<cmd>Telescope find_files theme=ivy<cr>', 'Find files using Telescope' },
+	['<leader>'] = { '<cmd>Telescope find_files theme=ivy<cr>', '[telescope] Find files' },
 	a = {
 		name = 'aerial',
-		{ '<cmd>AerialToggle!<CR>', 'Toggle Aerial' },
-		n = { '<cmd>AerialNavOpen<CR>', 'Open AerialNav' },
+		{ '<cmd>AerialToggle!<CR>', '[aerial] Toggle symbols pane' },
+		n = { '<cmd>AerialNavOpen<CR>', '[aerial] Open AerialNav' },
 	},
-	e = { '<cmd>NvimTreeToggle<cr>', 'Toggle the side file explorer [NvimTree]' },
+	e = { '<cmd>NvimTreeToggle<cr>', '[nvim-tree]Toggle the side file explorer' },
 	['-'] = { '<cmd>new<cr>', 'Split horizontal' },
 	['|'] = { '<cmd>vnew<cr>', 'Split horizontal' },
 	t = { '<cmd>enew<cr>', 'New buffer' },
 }, { prefix = '<leader>' })
 
---Buffer navigaitons
+-- Buffer navigaitons
 wk.register({
-	['<TAB>'] = { '<cmd>BufferNext<cr>', 'Move to the next buffer' },
-	['<S-TAB>'] = { '<cmd>BufferPrevious<cr>', 'Move to the previous buffer' },
-	['<C-p>'] = { '<cmd>BufferPin<cr>', 'Pin current buffer' },
-	['<C-c>'] = { '<cmd>BufferClose<cr>', 'Close current buffer' },
+	['<TAB>'] = { '<cmd>BufferNext<cr>', '[barbar] Move to the next buffer' },
+	['<S-TAB>'] = { '<cmd>BufferPrevious<cr>', '[barbar] Move to the previous buffer' },
+	['<C-p>'] = { '<cmd>BufferPin<cr>', '[barbar] Pin current buffer' },
+	['<C-c>'] = { '<cmd>BufferClose<cr>', '[barbar] Close current buffer' },
 })
+
+-- Vimtex (LaTeX support)
+wk.register({
+	l = {
+		name = 'vimtex',
+		l = '[vimtex] Compile',
+		f = '[vimtex] Forward searching',
+		i = '[vimtex] Show information',
+		I = '[vimtex] Show all information',
+		g = '[vimtex] Show status',
+		G = '[vimtex] Show all status',
+		a = '[vimtex] Context menu',
+		c = '[vimtex] Clean',
+		C = '[vimtex] Clean full',
+		e = '[vimtex] Show error',
+		k = '[vimtex] Stop',
+		K = '[vimtex] Stop all',
+		L = '[vimtex] Compile selected',
+		m = '[vimtex] Show imaps',
+		o = '[vimtex] Compile output',
+		q = '[vimtex] Show log',
+		s = '[vimtex] Toggle main',
+		t = '[vimtex] Open table of contents',
+		T = '[vimtex] Toggle table of contents',
+		v = '[vimtex] View the compiled file',
+		x = '[vimtex] Reload',
+		X = '[vimtex] Reload state',
+	}
+}, { prefix = '<space>' })
 
 -- Leap
 wk.register({
@@ -66,6 +95,6 @@ wk.register({
 
 -- Extras
 wk.register({
-	[','] = 'Aerial Next symbols',
-	m = 'Aerial Next symbols',
+	[','] = '[aerial] Next symbols',
+	m = '[aerial] Previous symbols',
 })

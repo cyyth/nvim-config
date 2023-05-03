@@ -1,7 +1,8 @@
 local colors = {
 	darkgray = '#16161d',
 	-- gray = '#727169',
-	gray = '#96958a',
+	-- gray = '#96958a',
+	gray = '#eeeeee',
 	white = '#eeeeee',
 	-- bg = nil,
 	bg = '#17171e',

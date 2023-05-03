@@ -5,6 +5,7 @@ vim.cmd [[
 	" let g:vimtex_compiler_method = 'xetex'
 
 	let maplocalleader = " "
+
 	hi! link texMathEnvArgName texEnvArgName
 	hi! link texMathZone LocalIdent
 	hi! link texMathZoneEnv texMathZone
@@ -18,4 +19,15 @@ vim.cmd [[
 	hi! link qfLineNr Normal
 	hi! link EndOfBuffer LineNr
 	hi! link Conceal LocalIdent
+
+	function! SyncTexForward()
+		let linenumber=line(".")
+		let colnumber=col(".")
+		let filename=bufname("%")
+		let filenamePDF=filename[:-4]."pdf"
+		let execstr="!zathura --synctex-forward " . linenumber . ":" . colnumber . ":" . filename . " " . filenamePDF . "&>/dev/null &"
+		silent exec execstr
+	endfunction
+
+	nnoremap <silent> <localleader>lf :call<space>SyncTexForward()<cr>
 ]]
