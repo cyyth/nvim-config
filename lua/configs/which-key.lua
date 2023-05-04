@@ -60,9 +60,10 @@ wk.register({
 
 -- Leap
 wk.register({
-	s = { 'Leap forward' },
-	S = { 'Leap backward' }
-})
+	name = 'leap',
+	f = { '<Plug>(leap-forward-to)', '[leap] forward' },
+	b = { '<Plug>(leap-backward-to)', '[leap] backward' },
+}, { prefix = '<space>' })
 
 -- Panes navigaitons
 wk.register({
@@ -97,4 +98,5 @@ wk.register({
 wk.register({
 	[','] = '[aerial] Next symbols',
 	m = '[aerial] Previous symbols',
+	['<leader><Tab>'] = { '<cmd>TSJToggle<cr>', '[treesj] Toggle splitting/joining current code block' }
 })

@@ -75,24 +75,33 @@ vim.cmd [[
 require('remap')   -- General reamapping
 require('plugins') -- Plugins manager
 
--- [Only in vscode]
+-- [When using nvim in vscode]
 require('configs.comment')
 require('configs.which-key')
-require('leap').add_default_mappings()
+require('nvim-surround').setup()
+require('leap').setup({ case_sensitive = false })
+
+require('treesj').setup({
+	use_default_keymaps = false,
+	cursor_behavior = 'hold',
+	notify = true,
+})
 
 -- [These only load when we are not in vscode]
 if not vim.g.vscode then
 	require('configs.telescope')
 	require('configs.treesitter')
+	require('configs.lsp')
+	require('configs.tex')
+
+	-- UI plugins
 	require('configs.colorscheme')
 	require('configs.gitsigns')
 	require('configs.lualine')
-	require('configs.tree')
 	require('configs.bar')
+	require('configs.tree')
 	require('configs.aerial')
 	require('configs.notify')
-	require('configs.lsp')
-	require('configs.tex')
 
 	-- Small Plugins
 	require('colorizer').setup()

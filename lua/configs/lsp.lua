@@ -1,6 +1,11 @@
 local lsp = require('lsp-zero')
+local border_style = 'single'
 
-lsp.preset('recommended')
+lsp.preset({
+	name = 'recommended',
+	suggest_lsp_servers = true,
+	float_boarder = border_style,
+})
 
 lsp.ensure_installed({
 	'tsserver',
@@ -32,13 +37,31 @@ lsp.set_sign_icons({
 
 lsp.setup()
 
+vim.lsp.handlers['textDocument/signatureHelp'] = vim.lsp.with(
+	vim.lsp.handlers.signature_help, {
+		border = 'single'
+	}
+)
+
+vim.lsp.handlers['textDocument/hover'] = vim.lsp.with(
+	vim.lsp.handlers.hover, {
+		border = border_style,
+	}
+)
+
 local cmp = require('cmp')
 local cmp_action = require('lsp-zero').cmp_action()
 
 cmp.setup({
 	window = {
-		completion = cmp.config.window.bordered({ border = 'rounded' }),
-		documentation = cmp.config.window.bordered({ border = 'rounded' })
+		completion = cmp.config.window.bordered({
+			border = border_style,
+			winhighlight = '',
+		}),
+		documentation = cmp.config.window.bordered({
+			border = border_style,
+			winhighlight = '',
+		})
 	},
 	mapping = {
 		['<Tab>'] = cmp_action.tab_complete(),
@@ -51,5 +74,8 @@ cmp.setup({
 			maxwidth = 40,
 			ellipsis_char = '...',
 		})
+	},
+	completion = {
+		keyword_length = 4,
 	},
 })

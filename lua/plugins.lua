@@ -22,10 +22,15 @@ return require('lazy').setup({
 		'nvim-telescope/telescope.nvim',
 		branch = '0.1.x',
 		dependencies = { { 'nvim-lua/plenary.nvim' } }
-	},                          -- fuzzy finder
-	'norcalli/nvim-colorizer.lua', -- show hex color on the editor
-	'numToStr/Comment.nvim',    -- useful commenter
-	'ggandor/leap.nvim',        -- better jumping (leaping)
+	},                                                   -- fuzzy finder
+	'norcalli/nvim-colorizer.lua',                       -- show hex color on the editor
+	'numToStr/Comment.nvim',                             -- useful commenter
+	'ggandor/leap.nvim',                                 -- better jumping (leaping)
+	{
+		'kylechui/nvim-surround',
+		dependencies = { 'nvim-treesitter/nvim-treesitter' }
+	},                                                   -- easy tool to edit surronding symbols
+	'Wansmer/treesj',                                    -- easily change from one-line to multi-line
 
 	-- Extra languages support
 	'JuliaEditorSupport/julia-vim', -- supports latex to unicode
