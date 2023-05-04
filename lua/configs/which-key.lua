@@ -29,6 +29,15 @@ wk.register({
 	['<C-c>'] = { '<cmd>BufferClose<cr>', '[barbar] Close current buffer' },
 })
 
+-- Debugging
+wk.register({
+	c = {
+		name = 'quick fix',
+		o = { '<cmd>copen<cr>', 'Open quick fix' },
+		c = { '<cmd>cclose<cr>', 'Close quick fix' },
+	}
+}, { prefix = '<leader>' })
+
 -- Vimtex (LaTeX support)
 wk.register({
 	l = {
