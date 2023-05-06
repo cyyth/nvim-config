@@ -2,7 +2,15 @@ vim.cmd [[
 	let g:vimtex_view_method = 'zathura' " Viewer selection
 
 	" LaTeX complier
-	" let g:vimtex_compiler_method = 'xetex'
+	let g:vimtex_compiler_latexmk = {
+		\ 'executable' : 'latexmk',
+		\ 'options' : [
+		\   '-xelatex',
+		\   '-file-line-error',
+		\   '-synctex=1',
+		\   '-interaction=nonstopmode',
+		\ ],
+		\}
 
 	let maplocalleader = " "
 
