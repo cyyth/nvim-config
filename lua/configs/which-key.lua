@@ -16,8 +16,8 @@ wk.register({
 		n = { '<cmd>AerialNavOpen<CR>', '[aerial] Open AerialNav' },
 	},
 	e = { '<cmd>NvimTreeToggle<cr>', '[nvim-tree]Toggle the side file explorer' },
-	-- ['-'] = { '<cmd>new<cr>', 'Split horizontal' },
-	-- ['|'] = { '<cmd>vnew<cr>', 'Split horizontal' },
+	['-'] = { '<cmd>new<cr>', 'Split horizontal' },
+	['|'] = { '<cmd>vnew<cr>', 'Split horizontal' },
 	t = { '<cmd>enew<cr>', 'New buffer' },
 }, { prefix = '<leader>' })
 
