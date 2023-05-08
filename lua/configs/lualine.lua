@@ -1,12 +1,10 @@
 local colors = {
-	darkgray = '#16161d',
-	-- gray = '#727169',
-	-- gray = '#96958a',
+	darkwhite = '#16161d',
 	gray = '#eeeeee',
+	dark_gray = '#535375',
 	white = '#eeeeee',
 	-- bg = nil,
 	bg = '#17171e',
-	-- bg = '#13131a',
 	normal = '#7e9cd8',
 	insert = '#98bb6c',
 	visual = '#a9a1e1',
@@ -26,34 +24,34 @@ local colors = {
 local theme = function()
 	return {
 		inactive = {
-			a = { fg = colors.gray, bg = colors.bg, gui = 'bold' },
-			b = { fg = colors.gray, bg = colors.bg },
-			c = { fg = colors.gray, bg = colors.bg },
+			a = { fg = colors.dark_gray, bg = colors.bg, gui = 'bold' },
+			b = { fg = colors.dark_gray, bg = colors.bg },
+			c = { fg = colors.dark_gray, bg = colors.bg },
 		},
 		visual = {
 			a = { fg = colors.visual, bg = colors.bg, gui = 'bold' },
-			b = { fg = colors.gray, bg = colors.bg },
-			c = { fg = colors.gray, bg = colors.bg },
+			b = { fg = colors.white, bg = colors.bg },
+			c = { fg = colors.white, bg = colors.bg },
 		},
 		replace = {
 			a = { fg = colors.replace, bg = colors.bg, gui = 'bold' },
-			b = { fg = colors.gray, bg = colors.bg },
-			c = { fg = colors.gray, bg = colors.bg },
+			b = { fg = colors.white, bg = colors.bg },
+			c = { fg = colors.white, bg = colors.bg },
 		},
 		normal = {
 			a = { fg = colors.normal, bg = colors.bg, gui = 'bold' },
-			b = { fg = colors.gray, bg = colors.bg },
-			c = { fg = colors.gray, bg = colors.bg },
+			b = { fg = colors.white, bg = colors.bg },
+			c = { fg = colors.white, bg = colors.bg },
 		},
 		insert = {
 			a = { fg = colors.insert, bg = colors.bg, gui = 'bold' },
-			b = { fg = colors.gray, bg = colors.bg },
-			c = { fg = colors.gray, bg = colors.bg },
+			b = { fg = colors.white, bg = colors.bg },
+			c = { fg = colors.white, bg = colors.bg },
 		},
 		command = {
 			a = { fg = colors.command, bg = colors.bg, gui = 'bold' },
-			b = { fg = colors.gray, bg = colors.bg },
-			c = { fg = colors.gray, bg = colors.bg },
+			b = { fg = colors.white, bg = colors.bg },
+			c = { fg = colors.white, bg = colors.bg },
 		},
 	}
 end
@@ -81,9 +79,9 @@ local my_filename = {
 local my_lsp_progress = {
 	'lsp_progress',
 	colors = {
-		percentage      = colors.gray,
-		title           = colors.gray,
-		message         = colors.gray,
+		percentage      = colors.white,
+		title           = colors.white,
+		message         = colors.white,
 		spinner         = colors.green,
 		lsp_client_name = colors.green,
 		use             = true,
